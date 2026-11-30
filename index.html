@@ -650,7 +650,7 @@
                   <span
                     class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-semibold">Continuous
                     Practice</span>
-                  <span class="font-mono text-xs text-muted dark:text-muted-dark">Algorithms & Data Structures</span>
+                  <span class="font-mono text-xs text-muted dark:text-muted-dark">Algorithms, Data Structures & Live Web UI</span>
                 </div>
                 <h3
                   class="text-2xl font-bold tracking-tight text-ink dark:text-ink-dark group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
@@ -658,14 +658,21 @@
                 </h3>
               </div>
 
-              <div class="flex items-center gap-3 shrink-0">
+              <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                <a href="https://ciccarellialan.github.io/The-programming-Challenges-Web/" target="_blank"
+                  rel="noopener"
+                  class="px-3.5 py-1.5 rounded-lg bg-emerald-500 text-white font-mono text-xs font-semibold hover:bg-emerald-600 transition-colors flex items-center gap-1.5 shadow-xs">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                  <span>Live Interface</span>
+                  <span class="text-xs">↗</span>
+                </a>
                 <a href="https://github.com/ciccarellialan/The-programming-Challenges" target="_blank" rel="noopener"
                   class="px-3.5 py-1.5 rounded-lg border border-borderLight dark:border-borderDark font-mono text-xs hover:bg-black/5 dark:hover:bg-white/5 transition-colors flex items-center gap-1.5">
                   <span>GitHub Repo</span>
                   <span class="text-xs">↗</span>
                 </a>
                 <button onclick="openDrawer('challenges')"
-                  class="px-3.5 py-1.5 rounded-lg bg-emerald-500 text-white font-mono text-xs font-semibold hover:bg-emerald-600 transition-colors">
+                  class="px-3.5 py-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-semibold hover:bg-emerald-500/20 transition-colors">
                   Case Study →
                 </button>
               </div>
@@ -674,33 +681,56 @@
             <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 mb-6 leading-relaxed">
               Repository based on the book <em>The Programming Challenges</em>, focused on honing fundamental computer
               science principles, algorithmic problem-solving, and solution reviews prioritizing readability and
-              descriptive
-              naming.
+              descriptive naming — now connected to its interactive web interface.
             </p>
 
-            <!-- 3-Panel Interactive View Switcher -->
+            <!-- Interactive View Switcher (Live App + Algorithmic Runner + Repo Structure + Solution Audit) -->
             <div
               class="rounded-xl border border-borderLight dark:border-borderDark bg-paper dark:bg-paper-dark overflow-hidden">
               <div
                 class="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 bg-black/5 dark:bg-white/5 border-b border-borderLight dark:border-borderDark">
                 <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
-                  <button onclick="switchProjectView('chal', 'output')" id="chal-btn-output"
-                    class="px-2.5 py-1 rounded bg-card dark:bg-card-dark font-semibold text-emerald-600 dark:text-emerald-400 shadow-xs">Algorithmic
+                  <button type="button" onclick="switchProjectView('chal', 'live')" id="chal-btn-live"
+                    class="px-2.5 py-1 rounded bg-card dark:bg-card-dark font-semibold text-emerald-600 dark:text-emerald-400 shadow-xs inline-flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>Live Interface</span>
+                  </button>
+                  <button type="button" onclick="switchProjectView('chal', 'output')" id="chal-btn-output"
+                    class="px-2.5 py-1 rounded text-muted dark:text-muted-dark hover:text-ink dark:hover:text-ink-dark">Algorithmic
                     Runner</button>
-                  <button onclick="switchProjectView('chal', 'tree')" id="chal-btn-tree"
+                  <button type="button" onclick="switchProjectView('chal', 'tree')" id="chal-btn-tree"
                     class="px-2.5 py-1 rounded text-muted dark:text-muted-dark hover:text-ink dark:hover:text-ink-dark">Repo
                     Structure</button>
-                  <button onclick="switchProjectView('chal', 'code')" id="chal-btn-code"
+                  <button type="button" onclick="switchProjectView('chal', 'code')" id="chal-btn-code"
                     class="px-2.5 py-1 rounded text-muted dark:text-muted-dark hover:text-ink dark:hover:text-ink-dark">Solution
                     Audit</button>
                 </div>
-                <span class="font-mono text-[10px] text-muted dark:text-muted-dark uppercase tracking-wider">Algorithm
-                  Practice</span>
+                <div class="flex items-center gap-2 font-mono text-[11px]">
+                  <button type="button" onclick="openChalModal()"
+                    class="px-2 py-1 rounded border border-borderLight dark:border-borderDark bg-card/70 dark:bg-card-dark/70 text-muted dark:text-muted-dark hover:text-emerald-600 dark:hover:text-emerald-400 hover:border-emerald-500/40 transition-colors"
+                    title="Expand live Programming Challenges interface to fullscreen">
+                    ⤢ Expand
+                  </button>
+                  <a href="https://ciccarellialan.github.io/The-programming-Challenges-Web/" target="_blank"
+                    rel="noopener"
+                    class="px-2 py-1 rounded border border-borderLight dark:border-borderDark bg-card/70 dark:bg-card-dark/70 text-emerald-600 dark:text-emerald-400 hover:border-emerald-500/50 transition-colors font-semibold">
+                    Open ↗
+                  </a>
+                </div>
               </div>
 
-              <div class="p-4 font-mono text-xs leading-relaxed overflow-x-auto">
+              <!-- View 0: Live Embedded Web Interface -->
+              <div id="chal-view-live" class="relative bg-paper dark:bg-paper-dark">
+                <iframe id="chal-live-iframe"
+                  src="https://ciccarellialan.github.io/The-programming-Challenges-Web/"
+                  title="The Programming Challenges — Live Interactive Interface"
+                  class="w-full h-[680px] sm:h-[740px] border-0 block bg-paper dark:bg-paper-dark"
+                  loading="lazy"></iframe>
+              </div>
+
+              <div id="chal-code-container" class="hidden p-4 font-mono text-xs leading-relaxed overflow-x-auto">
                 <!-- View 1: Console -->
-                <div id="chal-view-output" class="text-emerald-700 dark:text-emerald-400 space-y-1">
+                <div id="chal-view-output" class="hidden text-emerald-700 dark:text-emerald-400 space-y-1">
                   <div>[RUNNER] Executing Challenge 1.6.1: The 3n + 1 Problem</div>
                   <div>Input Range: i = 1, j = 10</div>
                   <div>Evaluating Cycle Lengths...</div>
@@ -1342,6 +1372,34 @@
     </div>
   </div>
 
+  <!-- FULLSCREEN LIVE PROGRAMMING CHALLENGES MODAL -->
+  <div id="chal-live-modal"
+    class="fixed inset-0 z-50 bg-paper/95 dark:bg-paper-dark/95 backdrop-blur-md hidden flex-col p-3 sm:p-5">
+    <div
+      class="flex flex-wrap items-center justify-between gap-3 max-w-6xl mx-auto w-full pb-3 mb-3 border-b border-borderLight dark:border-borderDark font-mono text-xs">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span class="font-bold text-ink dark:text-ink-dark text-sm">The Programming Challenges</span>
+        <span class="hidden sm:inline text-muted dark:text-muted-dark">/ Live Interactive Interface</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="https://ciccarellialan.github.io/The-programming-Challenges-Web/" target="_blank" rel="noopener"
+          class="px-3 py-1.5 rounded-lg border border-borderLight dark:border-borderDark bg-card dark:bg-card-dark text-emerald-600 dark:text-emerald-400 hover:border-emerald-500/50 transition-colors font-semibold">
+          Open in New Tab ↗
+        </a>
+        <button type="button" onclick="closeChalModal()"
+          class="px-3 py-1.5 rounded-lg bg-emerald-500 text-white hover:bg-emerald-600 transition-colors font-semibold">
+          ✕ Close
+        </button>
+      </div>
+    </div>
+    <div
+      class="flex-1 max-w-6xl mx-auto w-full rounded-2xl border border-borderLight dark:border-borderDark overflow-hidden shadow-2xl bg-paper dark:bg-paper-dark">
+      <iframe id="chal-modal-iframe" title="The Programming Challenges — Fullscreen Live Interface"
+        class="w-full h-full border-0 block bg-paper dark:bg-paper-dark"></iframe>
+    </div>
+  </div>
+
   <!-- PLAYABLE 60FPS ARCADE GAME OVERLAY -->
   <div id="game-overlay" class="fixed inset-0 z-50 bg-slate-950/95 flex flex-col justify-between p-4 hidden">
 
@@ -1509,11 +1567,12 @@
        2. Theme Toggle (Dark / Light)
        ======================================================== */
     const CALC_LIVE_URL = 'https://ciccarellialan.github.io/Descriptive-Statistics-Calculator-Web/';
+    const CHAL_LIVE_URL = 'https://ciccarellialan.github.io/The-programming-Challenges-Web/';
     const ENF_LIVE_URL = 'https://ciccarellialan.github.io/Game-EnfrenDados-Web/';
 
     function syncCalcIframesTheme() {
       const theme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
-      ['calc-live-iframe', 'calc-modal-iframe', 'enf-live-iframe', 'enf-modal-iframe'].forEach(id => {
+      ['calc-live-iframe', 'calc-modal-iframe', 'chal-live-iframe', 'chal-modal-iframe', 'enf-live-iframe', 'enf-modal-iframe'].forEach(id => {
         const frame = document.getElementById(id);
         if (frame && frame.contentWindow) {
           try {
@@ -1536,7 +1595,7 @@
       document.documentElement.classList.remove('dark');
     }
 
-    ['calc-live-iframe', 'calc-modal-iframe', 'enf-live-iframe', 'enf-modal-iframe'].forEach(id => {
+    ['calc-live-iframe', 'calc-modal-iframe', 'chal-live-iframe', 'chal-modal-iframe', 'enf-live-iframe', 'enf-modal-iframe'].forEach(id => {
       const frame = document.getElementById(id);
       if (frame) {
         frame.addEventListener('load', () => {
@@ -1575,6 +1634,27 @@
       document.body.style.overflow = '';
     }
 
+    function openChalModal() {
+      const modal = document.getElementById('chal-live-modal');
+      const modalIframe = document.getElementById('chal-modal-iframe');
+      if (!modal || !modalIframe) return;
+      if (modalIframe.getAttribute('src') !== CHAL_LIVE_URL) {
+        modalIframe.setAttribute('src', CHAL_LIVE_URL);
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      syncCalcIframesTheme();
+    }
+
+    function closeChalModal() {
+      const modal = document.getElementById('chal-live-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
     function openEnfModal() {
       const modal = document.getElementById('enf-live-modal');
       const modalIframe = document.getElementById('enf-modal-iframe');
@@ -1603,6 +1683,10 @@
         const calcModal = document.getElementById('calc-live-modal');
         if (calcModal && !calcModal.classList.contains('hidden')) {
           closeCalcModal();
+        }
+        const chalModal = document.getElementById('chal-live-modal');
+        if (chalModal && !chalModal.classList.contains('hidden')) {
+          closeChalModal();
         }
         const enfModal = document.getElementById('enf-live-modal');
         if (enfModal && !enfModal.classList.contains('hidden')) {
@@ -1731,12 +1815,14 @@
         // Do not hijack keys while any modal, drawer, or the arcade game is open
         const gameOverlay = document.getElementById('game-overlay');
         const calcModal = document.getElementById('calc-live-modal');
+        const chalModal = document.getElementById('chal-live-modal');
         const enfModal = document.getElementById('enf-live-modal');
         const drawer = document.getElementById('drawer');
         const noteModal = document.getElementById('note-modal');
         if (
           (gameOverlay && !gameOverlay.classList.contains('hidden')) ||
           (calcModal && !calcModal.classList.contains('hidden')) ||
+          (chalModal && !chalModal.classList.contains('hidden')) ||
           (enfModal && !enfModal.classList.contains('hidden')) ||
           (drawer && !drawer.classList.contains('translate-x-full')) ||
           (noteModal && !noteModal.classList.contains('pointer-events-none'))
@@ -2056,8 +2142,9 @@
       },
       challenges: {
         title: "The Programming Challenges",
-        subtitle: "Continuous Practice | Algorithms & Data Structures",
+        subtitle: "Continuous Practice | Algorithms, Data Structures & Live Web UI",
         repo: "https://github.com/ciccarellialan/The-programming-Challenges",
+        liveUrl: CHAL_LIVE_URL,
         description: "A dedicated algorithm repository based on classic competitive programming exercises. Every solution is written with clear naming, step-by-step logic clarity, and optimal performance.",
         highlights: [
           "Problem-solving practice in core algorithms: math, dynamic programming, sorting, and recursion.",
