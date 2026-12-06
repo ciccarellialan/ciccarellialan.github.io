@@ -284,108 +284,130 @@
       </p>
     </div>
 
-    <!-- Animated Pipeline Diagram Card -->
-    <div
-      class="reveal-on-scroll bg-card dark:bg-card-dark rounded-2xl border border-borderLight dark:border-borderDark p-6 sm:p-8 shadow-sm">
-      <div class="flex items-center justify-between mb-6 pb-4 border-b border-borderLight dark:border-borderDark">
-        <div class="flex items-center gap-2 font-mono text-xs text-muted dark:text-muted-dark">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
-          <span>PIPELINE ARCHITECTURE</span>
+    <!-- Three Vertical Pillars -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Left Panel: Core Engineering -->
+      <article
+        class="reveal-on-scroll group bg-card dark:bg-card-dark rounded-2xl border border-borderLight dark:border-borderDark hover:border-emerald-500/50 transition-all hover:-translate-y-1 p-6 sm:p-8 shadow-sm min-h-[380px] sm:min-h-[420px] flex flex-col justify-between">
+        <div>
+          <div class="mb-6">
+            <div
+              class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+                <line x1="14" y1="4" x2="10" y2="20"></line>
+              </svg>
+            </div>
+          </div>
+
+          <h3
+            class="text-xl font-bold tracking-tight text-ink dark:text-ink-dark group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors mb-3">
+            Core Engineering
+          </h3>
+          <div class="w-8 h-0.5 bg-emerald-500/60 rounded-full mb-5"></div>
+
+          <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Built three C++ projects from scratch, applying Robert C. Martin’s Clean Code principles for readable,
+            modular architecture.
+          </p>
         </div>
-        <span
-          class="font-mono text-xs px-2.5 py-1 rounded bg-black/5 dark:bg-white/5 text-slate-600 dark:text-slate-400">Spec-Driven
-          Development (SDD)</span>
-      </div>
 
-      <!-- Horizontal Pipeline Nodes (SVG Responsive Flow) -->
-      <div class="relative overflow-x-auto py-4">
-        <div class="min-w-[680px] flex items-center justify-between relative px-4">
-
-          <!-- Connecting Dashed SVG Line -->
-          <svg class="absolute top-1/2 left-0 w-full h-8 -translate-y-1/2 pointer-events-none z-0 px-12"
-            preserveAspectRatio="none">
-            <line x1="0" y1="16" x2="100%" y2="16" stroke="currentColor" class="text-emerald-500/40 pipeline-dash"
-              stroke-width="2" />
-          </svg>
-
-          <!-- Node 1 -->
-          <div
-            class="relative z-10 flex flex-col items-center bg-paper dark:bg-paper-dark p-3.5 rounded-xl border border-borderLight dark:border-borderDark w-36 hover:scale-105 transition-transform text-center shadow-xs">
-            <div
-              class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-mono text-xs font-bold mb-2">
-              01</div>
-            <span class="font-mono text-xs font-bold text-ink dark:text-ink-dark">Specs & Requirements</span>
-            <span class="text-[10px] text-muted dark:text-muted-dark mt-1">Clear scope definition</span>
-          </div>
-
-          <!-- Node 2 -->
-          <div
-            class="relative z-10 flex flex-col items-center bg-paper dark:bg-paper-dark p-3.5 rounded-xl border border-borderLight dark:border-borderDark w-36 hover:scale-105 transition-transform text-center shadow-xs">
-            <div
-              class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-mono text-xs font-bold mb-2">
-              02</div>
-            <span class="font-mono text-xs font-bold text-ink dark:text-ink-dark">Google Antigravity</span>
-            <span class="text-[10px] text-muted dark:text-muted-dark mt-1">SDD AI Workflow</span>
-          </div>
-
-          <!-- Node 3 -->
-          <div
-            class="relative z-10 flex flex-col items-center bg-paper dark:bg-paper-dark p-3.5 rounded-xl border border-borderLight dark:border-borderDark w-36 hover:scale-105 transition-transform text-center shadow-xs">
-            <div
-              class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-mono text-xs font-bold mb-2">
-              03</div>
-            <span class="font-mono text-xs font-bold text-ink dark:text-ink-dark">Modular C++</span>
-            <span class="text-[10px] text-muted dark:text-muted-dark mt-1">.h / .cpp separation</span>
-          </div>
-
-          <!-- Node 4 -->
-          <div
-            class="relative z-10 flex flex-col items-center bg-paper dark:bg-paper-dark p-3.5 rounded-xl border border-borderLight dark:border-borderDark w-36 hover:scale-105 transition-transform text-center shadow-xs">
-            <div
-              class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-mono text-xs font-bold mb-2">
-              04</div>
-            <span class="font-mono text-xs font-bold text-ink dark:text-ink-dark">Clean Code & DRY</span>
-            <span class="text-[10px] text-muted dark:text-muted-dark mt-1">SRP & Readability</span>
-          </div>
-
-          <!-- Node 5 -->
-          <div
-            class="relative z-10 flex flex-col items-center bg-paper dark:bg-paper-dark p-3.5 rounded-xl border border-borderLight dark:border-borderDark w-36 hover:scale-105 transition-transform text-center shadow-xs">
-            <div
-              class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-mono text-xs font-bold mb-2">
-              05</div>
-            <span class="font-mono text-xs font-bold text-ink dark:text-ink-dark">Git / GitHub</span>
-            <span class="text-[10px] text-muted dark:text-muted-dark mt-1">Version control</span>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Core Highlights List -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6 pt-6 border-t border-borderLight dark:border-borderDark">
         <div
-          class="p-3.5 rounded-xl bg-paper/50 dark:bg-paper-dark/50 border border-borderLight/60 dark:border-borderDark/60">
-          <h4 class="font-mono text-xs font-semibold text-emerald-600 dark:text-emerald-400 mb-1">Modular C++
-            Architecture</h4>
-          <p class="text-xs text-muted dark:text-muted-dark leading-relaxed">Separating function prototypes into header
-            files (<code class="text-slate-800 dark:text-slate-200">.h</code>) and implementations into (<code
-              class="text-slate-800 dark:text-slate-200">.cpp</code>) modules for maximum clarity and testability.</p>
+          class="pt-5 mt-8 border-t border-borderLight dark:border-borderDark flex flex-wrap gap-2 font-mono text-[11px] text-muted dark:text-muted-dark">
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">C++</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Clean
+            Code</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Modular
+            Architecture</span>
         </div>
+      </article>
+
+      <!-- Middle Panel: Modern Workflow -->
+      <article
+        class="reveal-on-scroll group bg-card dark:bg-card-dark rounded-2xl border border-borderLight dark:border-borderDark hover:border-indigo-500/50 transition-all hover:-translate-y-1 p-6 sm:p-8 shadow-sm min-h-[380px] sm:min-h-[420px] flex flex-col justify-between">
+        <div>
+          <div class="mb-6">
+            <div
+              class="w-11 h-11 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+          </div>
+
+          <h3
+            class="text-xl font-bold tracking-tight text-ink dark:text-ink-dark group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors mb-3">
+            Modern Workflow
+          </h3>
+          <div class="w-8 h-0.5 bg-indigo-500/60 rounded-full mb-5"></div>
+
+          <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Practiced Spec-Driven Development (SDD) with Google Antigravity to iteratively refine edge cases and
+            optimize code quality.
+          </p>
+        </div>
+
         <div
-          class="p-3.5 rounded-xl bg-paper/50 dark:bg-paper-dark/50 border border-borderLight/60 dark:border-borderDark/60">
-          <h4 class="font-mono text-xs font-semibold text-emerald-600 dark:text-emerald-400 mb-1">Clean Code (DRY & SRP)
-          </h4>
-          <p class="text-xs text-muted dark:text-muted-dark leading-relaxed">Don't Repeat Yourself (DRY) and Single
-            Responsibility Principle (SRP) to eliminate boilerplate and ensure long-term maintainability.</p>
+          class="pt-5 mt-8 border-t border-borderLight dark:border-borderDark flex flex-wrap gap-2 font-mono text-[11px] text-muted dark:text-muted-dark">
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">SDD</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Google
+            Antigravity</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Code
+            Quality</span>
         </div>
+      </article>
+
+      <!-- Right Panel: Version Control & Deployment -->
+      <article
+        class="reveal-on-scroll group bg-card dark:bg-card-dark rounded-2xl border border-borderLight dark:border-borderDark hover:border-emerald-500/50 transition-all hover:-translate-y-1 p-6 sm:p-8 shadow-sm min-h-[380px] sm:min-h-[420px] flex flex-col justify-between">
+        <div>
+          <div class="mb-6">
+            <div
+              class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="6" y1="3" x2="6" y2="15"></line>
+                <circle cx="18" cy="6" r="3"></circle>
+                <circle cx="6" cy="18" r="3"></circle>
+                <path d="M18 9a9 9 0 0 1-9 9"></path>
+              </svg>
+            </div>
+          </div>
+
+          <h3
+            class="text-xl font-bold tracking-tight text-ink dark:text-ink-dark group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors mb-3">
+            Version Control &amp; Deployment
+          </h3>
+          <div class="w-8 h-0.5 bg-emerald-500/60 rounded-full mb-5"></div>
+
+          <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+            Managed source code with Git and GitHub and deployed this portfolio using GitHub Pages.
+          </p>
+        </div>
+
         <div
-          class="p-3.5 rounded-xl bg-paper/50 dark:bg-paper-dark/50 border border-borderLight/60 dark:border-borderDark/60">
-          <h4 class="font-mono text-xs font-semibold text-emerald-600 dark:text-emerald-400 mb-1">Spec-Driven
-            Development</h4>
-          <p class="text-xs text-muted dark:text-muted-dark leading-relaxed">Leveraging Google Antigravity to craft
-            specs prior to execution, accelerating turnaround and reducing refactoring cycles.</p>
+          class="pt-5 mt-8 border-t border-borderLight dark:border-borderDark flex flex-wrap gap-2 font-mono text-[11px] text-muted dark:text-muted-dark">
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Git</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">GitHub</span>
+          <span
+            class="px-2.5 py-1 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">GitHub
+            Pages</span>
         </div>
-      </div>
+      </article>
 
     </div>
   </section>
@@ -633,7 +655,8 @@
                         <div>└── <span class="text-emerald-600 dark:text-emerald-400 font-semibold">index.html</span>
                           <span class="text-muted dark:text-muted-dark">// Full reactive web interface using the exact
                             portfolio
-                            editorial color-set</span></div>
+                            editorial color-set</span>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -650,7 +673,8 @@
                   <span
                     class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-semibold">Continuous
                     Practice</span>
-                  <span class="font-mono text-xs text-muted dark:text-muted-dark">Algorithms, Data Structures & Live Web UI</span>
+                  <span class="font-mono text-xs text-muted dark:text-muted-dark">Algorithms, Data Structures & Live Web
+                    UI</span>
                 </div>
                 <h3
                   class="text-2xl font-bold tracking-tight text-ink dark:text-ink-dark group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
@@ -721,8 +745,7 @@
 
               <!-- View 0: Live Embedded Web Interface -->
               <div id="chal-view-live" class="relative bg-paper dark:bg-paper-dark">
-                <iframe id="chal-live-iframe"
-                  src="https://ciccarellialan.github.io/The-programming-Challenges-Web/"
+                <iframe id="chal-live-iframe" src="https://ciccarellialan.github.io/The-programming-Challenges-Web/"
                   title="The Programming Challenges — Live Interactive Interface"
                   class="w-full h-[680px] sm:h-[740px] border-0 block bg-paper dark:bg-paper-dark"
                   loading="lazy"></iframe>
@@ -938,7 +961,8 @@
                         </div>
                         <div>└── <span class="text-emerald-600 dark:text-emerald-400 font-semibold">index.html</span>
                           <span class="text-muted dark:text-muted-dark">// Reactive HTML interface using the exact
-                            portfolio editorial color-set &amp; particle halo</span></div>
+                            portfolio editorial color-set &amp; particle halo</span>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -993,10 +1017,9 @@
           class="reveal-on-scroll bg-card dark:bg-card-dark p-6 rounded-2xl border border-borderLight dark:border-borderDark">
           <div
             class="flex items-center justify-between text-xs font-mono text-emerald-600 dark:text-emerald-400 font-semibold mb-2">
-            <span>2024 – Actualidad</span>
-            <span class="px-2 py-0.5 rounded bg-emerald-500/10">In Progress</span>
+            <span>2024 – In Progress</span>
           </div>
-          <h4 class="text-lg font-bold text-ink dark:text-ink-dark">Tecnicatura Universitaria en Programación</h4>
+          <h4 class="text-lg font-bold text-ink dark:text-ink-dark">University Technical Degree in Programming</h4>
           <p class="text-sm font-medium text-muted dark:text-muted-dark mb-3">Universidad Tecnológica Nacional (UTN) ·
             Buenos Aires, Argentina</p>
           <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -1005,21 +1028,11 @@
           </p>
         </div>
 
-        <div
-          class="reveal-on-scroll bg-card dark:bg-card-dark p-6 rounded-2xl border border-borderLight dark:border-borderDark">
-          <div class="text-xs font-mono text-muted dark:text-muted-dark font-semibold mb-2">
-            2013 – 2019
-          </div>
-          <h4 class="text-lg font-bold text-ink dark:text-ink-dark">Bachiller en Ciencias Naturales</h4>
-          <p class="text-sm font-medium text-muted dark:text-muted-dark">Escuela Secundaria N.º 23 René Favaloro ·
-            Buenos Aires, Argentina</p>
-        </div>
-
-        <!-- Languages & Profile Info -->
+        <!-- Languages -->
         <div
           class="reveal-on-scroll bg-card dark:bg-card-dark p-6 rounded-2xl border border-borderLight dark:border-borderDark">
           <h4 class="font-mono text-xs font-semibold text-muted dark:text-muted-dark uppercase tracking-wider mb-3">
-            Languages & Profile</h4>
+            Languages</h4>
           <ul class="space-y-2.5 text-xs text-slate-700 dark:text-slate-300 font-mono">
             <li class="flex items-center justify-between">
               <span>Spanish</span>
@@ -1030,11 +1043,6 @@
               <a href="https://cert.efset.org/en/eiAj85" target="_blank" rel="noopener"
                 class="text-indigo-600 dark:text-indigo-400 underline font-semibold hover:opacity-80">Intermediate (EF
                 SET Cert) ↗</a>
-            </li>
-            <li
-              class="pt-2 border-t border-borderLight dark:border-borderDark text-slate-500 dark:text-slate-400 font-sans">
-              <span class="font-semibold text-slate-700 dark:text-slate-300">Additional info:</span> Persona con
-              discapacidad física (fully adapted desk setup, dedicated focus, and commitment to high-craft software).
             </li>
           </ul>
         </div>
@@ -1050,7 +1058,7 @@
           <div>
             <h4
               class="font-mono text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider mb-2">
-              Languages & Core</h4>
+              Programming Languages</h4>
             <div class="flex flex-wrap gap-2 font-mono text-xs">
               <span
                 class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark font-bold">C++</span>
@@ -1058,47 +1066,16 @@
                 class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Git</span>
               <span
                 class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">GitHub</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Data
-                Structures</span>
             </div>
           </div>
 
           <div>
             <h4 class="font-mono text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider mb-2">
-              Workflow & Tools</h4>
+              Tools</h4>
             <div class="flex flex-wrap gap-2 font-mono text-xs">
               <span
                 class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Google
                 Antigravity</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Spec-Driven
-                Dev (SDD)</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Visual
-                Studio Code</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">GCC
-                / G++</span>
-            </div>
-          </div>
-
-          <div>
-            <h4 class="font-mono text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-2">
-              Engineering Principles</h4>
-            <div class="flex flex-wrap gap-2 font-mono text-xs">
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Clean
-                Code</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">DRY
-                (Don't Repeat Yourself)</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">SRP
-                (Single Responsibility)</span>
-              <span
-                class="px-3 py-1.5 rounded-lg bg-paper dark:bg-paper-dark border border-borderLight dark:border-borderDark">Modular
-                .h/.cpp</span>
             </div>
           </div>
         </div>
@@ -1257,9 +1234,8 @@
   </a>
 
   <!-- Project Panel Floating Side Arrows (Prev / Next Project) -->
-  <button type="button" id="project-side-prev" onclick="prevProjectSlideFromSide()"
-    aria-label="Previous project" title="Previous project"
-    style="left: max(0.75rem, calc(50% - 34.5rem));"
+  <button type="button" id="project-side-prev" onclick="prevProjectSlideFromSide()" aria-label="Previous project"
+    title="Previous project" style="left: max(0.75rem, calc(50% - 34.5rem));"
     class="fixed top-1/2 -translate-y-1/2 z-30 w-12 h-12 rounded-full flex items-center justify-center bg-ink/10 hover:bg-ink/15 dark:bg-white/10 dark:hover:bg-white/15 text-ink dark:text-slate-200 border border-ink/10 dark:border-white/10 hover:border-emerald-500/40 dark:hover:border-emerald-400/40 backdrop-blur-md shadow-lg transition-[opacity,transform,background-color,border-color] duration-300 hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 opacity-0 pointer-events-none -translate-x-2 group">
     <svg class="w-5 h-5 transition-transform duration-300 group-hover:-translate-x-0.5" fill="none"
       stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"
@@ -1268,13 +1244,11 @@
     </svg>
   </button>
 
-  <button type="button" id="project-side-next" onclick="nextProjectSlideFromSide()"
-    aria-label="Next project" title="Next project"
-    style="right: max(0.75rem, calc(50% - 34.5rem));"
+  <button type="button" id="project-side-next" onclick="nextProjectSlideFromSide()" aria-label="Next project"
+    title="Next project" style="right: max(0.75rem, calc(50% - 34.5rem));"
     class="fixed top-1/2 -translate-y-1/2 z-30 w-12 h-12 rounded-full flex items-center justify-center bg-ink/10 hover:bg-ink/15 dark:bg-white/10 dark:hover:bg-white/15 text-ink dark:text-slate-200 border border-ink/10 dark:border-white/10 hover:border-emerald-500/40 dark:hover:border-emerald-400/40 backdrop-blur-md shadow-lg transition-[opacity,transform,background-color,border-color] duration-300 hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 opacity-0 pointer-events-none translate-x-2 group">
-    <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none"
-      stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"
-      aria-hidden="true">
+    <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor"
+      stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M9.5 6.5L15 12l-5.5 5.5"></path>
     </svg>
   </button>
